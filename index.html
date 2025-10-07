@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BitCib – Investiční platforma</title>
+<style>
+body {margin:0; font-family: Arial,sans-serif; background:#121212; color:#e0e0e0;}
+header {background:#1e1e1e; display:flex; align-items:center; justify-content:space-between; padding:10px 20px; position:sticky; top:0; z-index:100;}
+header img {height:50px;}
+nav a {color:#e0e0e0; text-decoration:none; margin:0 10px; font-weight:bold; cursor:pointer;}
+nav a.active {color:#00d1b2;}
+.container {max-width:900px; margin:auto; padding:40px 20px;}
+.tabcontent {display:none;}
+.tabcontent.active {display:block;}
+h1,h2 {color:#00d1b2;}
+p {margin-bottom:20px;}
+a.button {display:block; width:fit-content; margin:40px auto; padding:15px 40px; background:#00d1b2; color:#121212; text-decoration:none; font-size:18px; border-radius:8px; font-weight:bold; text-align:center;}
+a.button:hover {background:#00b29a;}
+footer {margin-top:60px; padding:30px 20px; background:#1e1e1e; text-align:center; font-size:14px; border-top:1px solid #333;}
+footer p {margin:5px 0;}
+</style>
+</head>
+<body>
+
+<header>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Bitcoin_logo.png" alt="BitCib Logo">
+  <nav>
+    <a class="active" onclick="openTab(event,'home')">Domů</a>
+    <a onclick="openTab(event,'strategie')">Strategie výdělku</a>
+    <a onclick="openTab(event,'rozdeleni')">Rozdělení příjmů</a>
+    <a onclick="openTab(event,'podminky')">Investiční podmínky</a>
+    <a onclick="openTab(event,'kontakt')">Kontakt</a>
+  </nav>
+</header>
+
+<div class="container">
+<!-- Domů -->
+<div id="home" class="tabcontent active">
+<h1>BitCib – Investiční platforma</h1>
+<p>Jedinečná příležitost investovat bez zkušeností. Žádné školení, žádné znalosti, jednoduchý a transparentní proces, stabilní a bezpečné prostředky.</p>
+</div>
+
+<!-- Strategie výdělku -->
+<div id="strategie" class="tabcontent">
+<h2>Strategie vydělávání kryptoměn</h2>
+<p>Existují různé kryptoměny. Je jich obrovské množství a každý den se objevují nové. Uměle se vytváří poptávka po kryptoměně, což způsobuje rychlý růst ceny. Na vrcholu hodnoty se prodají mince a realizuje se zisk. Zároveň lze využívat krátké pozice k vydělávání i při poklesu ceny.</p>
+<p>Čím více prostředků má firma k dispozici, tím více může ovlivňovat pohyby cen i u větších tokenů, což zvyšuje výnosy. Proto se využívají i investice klientů, kteří tak získávají stabilní zdroj příjmů bez rizika ztráty prostředků.</p>
+</div>
+
+<!-- Rozdělení příjmů -->
+<div id="rozdeleni" class="tabcontent">
+<h2>Rozdělení příjmů</h2>
+<p>Zisk se dělí 50/50 mezi klienta a společnost. Počáteční investice klienta zůstává celá.</p>
+<p><strong>Příklad:</strong> Investice 100 000 CZK, zisk 600 000 CZK → klient získá 300 000 CZK + počáteční investici 100 000 CZK, celkem 400 000 CZK.</p>
+</div>
+
+<!-- Investiční podmínky -->
+<div id="podminky" class="tabcontent">
+<h2>Investiční podmínky</h2>
+<p>Minimální investice: 50 000 CZK. Výnosy mohou být 200–250 000 CZK při menších vkladech, 400 000 CZK a více při investicích 100 000 CZK. Počáteční investice se vrací v plné výši.</p>
+<p>Délka čekání na výplatu: 2–5 dní, maximálně 5 dní. Všechny investice pojištěny vlastními prostředky firmy. Minimální riziko ztráty.</p>
+<p>Další výhody: vyšší vklady poskytují osobní konzultace, video hovory, uzavřený chat a semináře.</p>
+</div>
+
+<!-- Kontakt -->
+<div id="kontakt" class="tabcontent">
+<h2>Kontakt</h2>
+<p><strong>BitCib Project s.r.o.</strong></p>
+<p>IČO: 21745536</p>
+<p>Adresa sídla: Senovážné náměstí 978/23, Nové Město (Praha 1), 110 00 Praha</p>
+<p>Datová schránka: 9d5tyh3</p>
+<a href="https://t.me/luckiest_style" class="button">Investujte nyní</a>
+</div>
+
+</div>
+
+<script>
+function openTab(evt, tabName) {
+  var i, tabcontent, tablinks;
+  tabcontent = document.getElementsByClassName("tabcontent");
+  for (i = 0; i < tabcontent.length; i++) {
+    tabcontent[i].classList.remove("active");
+  }
+  tablinks = document.getElementsByTagName("a");
+  for (i = 0; i < tablinks.length; i++) {
+    tablinks[i].classList.remove("active");
+  }
+  document.getElementById(tabName).classList.add("active");
+  evt.currentTarget.classList.add("active");
+}
+</script>
+
+</body>
+</html>
